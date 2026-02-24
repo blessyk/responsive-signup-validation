@@ -1,0 +1,197 @@
+body{
+    min-height:100vh;
+    background: linear-gradient(-45deg, #0d6efd, #003c8f, #1e3c72, #2a5298);
+    background-size: 400% 400%;
+    animation: gradientMove 12s ease infinite;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+@keyframes gradientMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+.register-wrapper{
+    min-height:100vh;
+}
+
+.brand-panel{
+    background: linear-gradient(135deg,#0d6efd,#003c8f);
+    color:#fff;
+    padding:60px 40px;
+    border-radius:20px 0 0 20px;
+}
+
+.brand-panel h2{
+    font-weight:700;
+}
+
+.form-card{
+    background:#fff;
+    padding:50px;
+    border-radius:0 20px 20px 0;
+    box-shadow:0 20px 40px rgba(0,0,0,0.08);
+}
+
+.form-control{
+    border-radius:10px;
+}
+
+.form-control:focus{
+    border-color:#0d6efd;
+    box-shadow:0 0 0 0.15rem rgba(13,110,253,.25);
+}
+
+.btn-primary{
+    border-radius:10px;
+    font-weight:600;
+    padding:12px;
+}
+
+.strength-bar{
+    height:6px;
+    border-radius:10px;
+    margin-top:5px;
+    transition:0.3s;
+}
+
+
+/* Background animation */
+@keyframes gradientBG{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Floating shapes */
+.shape{
+    position:absolute;
+    border-radius:50%;
+    background:rgba(255,255,255,0.2);
+    animation: float 8s infinite ease-in-out alternate;
+}
+
+.shape:nth-child(1){
+    width:200px;
+    height:200px;
+    top:10%;
+    left:10%;
+}
+
+.shape:nth-child(2){
+    width:150px;
+    height:150px;
+    bottom:15%;
+    right:15%;
+    animation-duration:10s;
+}
+
+@keyframes float{
+    from{transform:translateY(0px);}
+    to{transform:translateY(-40px);}
+}
+
+/* Login Card */
+.login-card{
+    position:relative;
+    z-index:1;
+    width:100%;
+    max-width:400px;
+    padding:40px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.15);
+    backdrop-filter:blur(20px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.3);
+    color:#fff;
+    animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+    from{opacity:0; transform:translateY(20px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+.btn-login{
+    background:linear-gradient(45deg,#ff6ec4,#7873f5);
+    border:none;
+    border-radius:12px;
+    font-weight:600;
+    color:#fff;
+    transition:0.3s;
+}
+
+.btn-login:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px #fff;
+}
+
+.toggle-icon{
+    position:absolute;
+    top:50%;
+    right:15px;
+    transform:translateY(-50%);
+    cursor:pointer;
+    color:#555;
+}
+
+@media (max-width: 992px){
+
+    .brand-panel{
+        padding:40px 25px;
+        border-radius:20px 20px 0 0;
+        text-align:center;
+    }
+
+    .form-card{
+        padding:40px 30px;
+        border-radius:0 0 20px 20px;
+    }
+
+}
+
+@media (max-width: 768px){
+
+    .register-wrapper{
+        padding:20px !important;
+        align-items:flex-start !important;
+    }
+
+    .brand-panel{
+        display:none !important;
+    }
+
+    .form-card{
+        border-radius:20px;
+        padding:30px 25px;
+    }
+
+    .form-card h4{
+        font-size:20px;
+    }
+
+    .btn-primary{
+        padding:10px;
+        font-size:15px;
+    }
+
+}
+
+@media (max-width: 576px){
+
+    body{
+        background-size:200% 200%; /* smoother animation on small screens */
+    }
+
+    .form-card{
+        padding:25px 18px;
+    }
+
+    .form-floating label{
+        font-size:14px;
+    }
+
+    .strength-bar{
+        height:4px;
+    }
+
+}
